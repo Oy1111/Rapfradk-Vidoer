@@ -1,0 +1,17 @@
+{
+  "title": "Eksempel",
+  "artist": "RAPFRADK",
+  "durationInSeconds": 16,
+  "fps": 30,
+  "style": "night-window-mood",
+  "hook": { "text": "SKRUE OP FOR LYDEN", "duration": 2.5 },
+  "outro": { "duration": 3 },
+  "assets": {},
+  "lines": [
+    { "start": 0.5, "end": 3.0, "text": "Sent i nat og byen sover", "highlight": ["nat"] },
+    { "start": 3.0, "end": 5.5, "text": "Kun ét vindue brænder stadig", "highlight": ["vindue"] },
+    { "start": 5.5, "end": 8.0, "text": "Tæller timer tæller penge", "highlight": ["penge"] },
+    { "start": 8.0, "end": 10.5, "text": "Ingen ved hvor længe", "highlight": ["længe"] },
+    { "start": 10.5, "end": 13.0, "text": "Men vi er her endnu", "highlight": ["endnu"] }
+  ]
+}
